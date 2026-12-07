@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=4" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=3" width="100%" alt="" />
 </p>
 
 <div align="center">
@@ -8,22 +8,20 @@
 
 **Senior Developer & Security Architect**
 
-> _"Kod bir sanattır, otomasyon ise bu sanatın disiplini."_
+<i>"Kod bir sanattır, otomasyon ise bu sanatın disiplini."</i>
 
 Python ekosisteminde çalışan; siber güvenlik araçları, web otomasyonları ve sistem uygulamaları geliştiren bir mühendisim. Karmaşık sistemleri sadeleştirmeye, okunur kod ve temiz arayüzler üretmeye odaklanıyorum.
 
+<h3>Teknolojiler</h3>
+
+<img src="https://skillicons.dev/icons?i=py,bash,linux,docker,git,cpp,kotlin,react&theme=dark" alt="Teknolojiler" />
+
 </div>
-
-### Teknolojiler
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,bash,linux,docker,git,cpp,kotlin,react&theme=dark" alt="Teknolojiler" />
-</p>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=45&text=%C3%96NE%20%C3%87IKAN%20PROJELER&fontSize=22&fontColor=ff0000" width="100%" alt="Öne Çıkan Projeler" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=45&text=%C3%96NE%20%C3%87IKAN%20PROJELER&fontSize=22&fontColor=ff0000" width="100%" alt="Öne Çıkan Projeler" />
 </div>
 
 <table align="center" width="100%">
@@ -34,7 +32,7 @@ Python ekosisteminde çalışan; siber güvenlik araçları, web otomasyonları 
       <br /><br />
       <font size="4"><b>Tengri</b></font>
       <br />
-      <sub>DirectX 11 sistem optimizasyon motoru</sub>
+      <sub>Sistem optimizasyon motoru</sub>
       <br /><br />
       <a href="https://github.com/Memati8383/Tengri">
         <img src="https://img.shields.io/badge/REPOYA_G%C4%B0T-ff0000?style=for-the-badge&logo=github&logoColor=white" alt="Tengri reposu" />
@@ -78,14 +76,14 @@ Python ekosisteminde çalışan; siber güvenlik araçları, web otomasyonları 
 
 <p align="center">
   <a href="https://github.com/Memati8383">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Memati8383&cache_seconds=7200&layout=compact&theme=dark&border_radius=10" alt="GitHub istatistikleri" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Memati8383&theme=github_dark" alt="GitHub istatistikleri" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://t.me/AlemdarFerit"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://t.me/AlemdarFerit"><img src="https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
 <div align="right">
