@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/images/avatar-hooded-coder-v3-d096ad.jpg" width="160" height="160" alt="Memati 8383" style="border-radius:50%; border:2px solid ff0000;" />
+<img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/images/avatar-rounded.png" width="180" height="180" alt="Memati 8383" />
 
 # MEMATI&nbsp;8383
 
@@ -24,8 +24,10 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 İşin ölçüsü basit: okunur kod, çalışan çıktı, gereksiz hiçbir şey.
 
-`Tengri` · 80 ince ayar, 92 registry anahtarı, MFT analizi
-`argus` · 107 sitede OSINT & recon
+- **Tengri** — 80 ince ayar, 92 registry anahtarı, MFT analizi
+- **argus** — 107 sitede OSINT & recon
+- **HackKeys** — tamamen çevrimdışı Android klavyesi
+- **nirengi** — Türkiye açık veri haritası
 
 </td>
 <td width="42%" valign="top">
