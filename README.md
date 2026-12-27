@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/images/avatar-rounded.png" width="180" height="180" alt="Memati 8383" />
+<img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/images/avatar.svg" width="180" height="180" alt="Memati 8383" />
 
 # MEMATI&nbsp;8383
 
