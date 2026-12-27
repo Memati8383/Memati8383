@@ -160,5 +160,6 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
-  <sub><i>Her satır kod, bir imza değerindedir.</i></sub>
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/assets/signature.svg" width="720" alt="Her satır kod, bir imza değerindedir — Memati 8383" />
 </div>
