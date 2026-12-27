@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/assets/monogram.svg" width="170" alt="M8 monogram" />
-
 # MEMATI&nbsp;8383
 
 `senior developer` · `security architect`
