@@ -59,7 +59,7 @@ Güvenlik tarafında **araç geliştirme**, **otomasyon** ve **sistem seviyesi m
 <br /><br />
 <sub>C++ · Windows</sub>
 <br /><br />
-<a href="https://github.com/Memati8383/Tengri">→ repoya git</a>
+<a href="https://github.com/Memati8383/Tengri"><img src="https://img.shields.io/badge/repoya_git-990000?style=flat-square&logo=github&logoColor=white" alt="Tengri reposu" /></a>
 <br /><br />
 </td>
 <td width="33%" align="center" valign="top">
@@ -70,7 +70,7 @@ Güvenlik tarafında **araç geliştirme**, **otomasyon** ve **sistem seviyesi m
 <br /><br />
 <sub>Python · Supabase</sub>
 <br /><br />
-<a href="https://github.com/Memati8383/niko-with-gemini">→ repoya git</a>
+<a href="https://github.com/Memati8383/niko-with-gemini"><img src="https://img.shields.io/badge/repoya_git-990000?style=flat-square&logo=github&logoColor=white" alt="Niko reposu" /></a>
 <br /><br />
 </td>
 <td width="33%" align="center" valign="top">
@@ -81,7 +81,7 @@ Güvenlik tarafında **araç geliştirme**, **otomasyon** ve **sistem seviyesi m
 <br /><br />
 <sub>Python · Windows</sub>
 <br /><br />
-<a href="https://github.com/Memati8383/Advanced-Text-Editor">→ repoya git</a>
+<a href="https://github.com/Memati8383/Advanced-Text-Editor"><img src="https://img.shields.io/badge/repoya_git-990000?style=flat-square&logo=github&logoColor=white" alt="Advanced Text Editor reposu" /></a>
 <br /><br />
 </td>
 </tr>
@@ -102,13 +102,16 @@ Güvenlik tarafında **araç geliştirme**, **otomasyon** ve **sistem seviyesi m
 <br /><br />
 
 <a href="https://github.com/Memati8383">
-  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Memati8383&theme=github_dark" alt="İstatistikler" />
+  <img src="https://img.shields.io/badge/Y%C4%B1ld%C4%B1z-3-1a0000?style=flat-square&logo=github&logoColor=ff0000&labelColor=0d0d0d" alt="Yıldız" />
 </a>
 <a href="https://github.com/Memati8383">
-  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Memati8383&theme=github_dark" alt="Dil dağılımı" />
+  <img src="https://img.shields.io/badge/Commit-1.2k-1a0000?style=flat-square&logo=git&logoColor=ff0000&labelColor=0d0d0d" alt="Commit" />
 </a>
 <a href="https://github.com/Memati8383">
-  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Memati8383&theme=github_dark" alt="En çok commit dili" />
+  <img src="https://img.shields.io/badge/Repo-33-1a0000?style=flat-square&logo=gitbook&logoColor=ff0000&labelColor=0d0d0d" alt="Repo" />
+</a>
+<a href="https://github.com/Memati8383">
+  <img src="https://img.shields.io/badge/Katk%C4%B1-33%20repo-1a0000?style=flat-square&logo=githubactions&logoColor=ff0000&labelColor=0d0d0d" alt="Katkı" />
 </a>
 
 </div>
