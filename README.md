@@ -49,15 +49,43 @@ Güvenlik tarafında **araç geliştirme**, **otomasyon** ve **sistem seviyesi m
 
 ### Öne Çıkan Projeler
 
-<a href="https://github.com/Memati8383/Tengri">
-  <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=Memati8383&repo=Tengri&bg_color=0d0d0d&title_color=ff0000&text_color=c9c9c9&icon_color=ff0000&border_color=2a0000" alt="Tengri" />
-</a>
-<a href="https://github.com/Memati8383/niko-with-gemini">
-  <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=Memati8383&repo=niko-with-gemini&bg_color=0d0d0d&title_color=ff0000&text_color=c9c9c9&icon_color=ff0000&border_color=2a0000" alt="Niko with Gemini" />
-</a>
-<a href="https://github.com/Memati8383/Advanced-Text-Editor">
-  <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=Memati8383&repo=Advanced-Text-Editor&bg_color=0d0d0d&title_color=ff0000&text_color=c9c9c9&icon_color=ff0000&border_color=2a0000" alt="Advanced Text Editor" />
-</a>
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top">
+<br />
+<b>Tengri</b>
+<br />
+<sub>Sistem optimizasyon motoru</sub>
+<br /><br />
+<sub>C++ · Windows</sub>
+<br /><br />
+<a href="https://github.com/Memati8383/Tengri">→ repoya git</a>
+<br /><br />
+</td>
+<td width="33%" align="center" valign="top">
+<br />
+<b>Niko with Gemini</b>
+<br />
+<sub>Gemini destekli AI asistan</sub>
+<br /><br />
+<sub>Python · Supabase</sub>
+<br /><br />
+<a href="https://github.com/Memati8383/niko-with-gemini">→ repoya git</a>
+<br /><br />
+</td>
+<td width="33%" align="center" valign="top">
+<br />
+<b>Advanced Text Editor</b>
+<br />
+<sub>Masaüstü metin düzenleyici</sub>
+<br /><br />
+<sub>Python · Windows</sub>
+<br /><br />
+<a href="https://github.com/Memati8383/Advanced-Text-Editor">→ repoya git</a>
+<br /><br />
+</td>
+</tr>
+</table>
 
 </div>
 
