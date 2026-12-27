@@ -16,26 +16,33 @@
 
 ### Hakkında
 
-Python ekosisteminde çalışıyorum. Siber güvenlik araçları, web otomasyonları ve sistem uygulamaları geliştiriyorum.
+Siber güvenlik, otomasyon ve sistem programlama üzerine çalışan bir geliştiriciyim. Masaüstü, Android ve web tarafında araçlar yazıyorum — hepsi açık kaynak, hepsi sıfır telemetri.
 
-İşin özü sadeleştirmek: okunur kod, temiz arayüz, çalışan şey. Gürültü değil.
+Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, veri, yapay zekâ) kadar uçtan uca çalışırım. Ortadaki katmanı sevmem: ya sistemin dibine inerim ya da kullanıcının gözüne bakarım.
 
-Güvenlik tarafında **araç geliştirme**, **otomasyon** ve **sistem seviyesi müdahale** üzerine yoğunlaşıyorum — saldırı yüzeyini anlayıp savunmayı ona göre kurmak.
+İşin ölçüsü basit: okunur kod, çalışan çıktı, gereksiz hiçbir şey.
 
 </td>
 <td width="42%" valign="top">
 
 ### Yığın
 
-`Python` · `Bash` · `Linux` · `Docker`
-`Git` · `C++` · `Kotlin` · `React`
-`Windows` · `Supabase`
+**Diller**
+`Python` · `C++` · `C#` · `Kotlin` · `Rust` · `TypeScript`
+
+**Masaüstü & Sistem**
+`Win32` · `DirectX 11` · `Dear ImGui` · `.NET 8` · `Tauri 2` · `Slint`
+
+**Mobil & Web**
+`Android` · `React` · `Supabase` · `SQLite`
+
+**Altyapı**
+`Linux` · `Docker` · `Git` · `Bash`
 
 <br />
 
 <a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=ff0000" alt="GitHub" /></a>
 <a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=flat-square&logo=instagram&logoColor=ff0000" alt="Instagram" /></a>
-<a href="https://t.me/AlemdarFerit"><img src="https://img.shields.io/badge/Telegram-0d0d0d?style=flat-square&logo=telegram&logoColor=ff0000" alt="Telegram" /></a>
 
 </td>
 </tr>
@@ -123,55 +130,6 @@ Güvenlik tarafında **araç geliştirme**, **otomasyon** ve **sistem seviyesi m
 </td>
 </tr>
 </table>
-
-<div align="center">
-
-### Tüm Projeler
-
-</div>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-**Sistem &amp; Güvenlik**
-- [Tengri](https://github.com/Memati8383/Tengri) — C++ sistem optimizasyon motoru
-- [ProxyScraper](https://github.com/Memati8383/ProxyScraper) — Rust, 48 kaynaktan paralel proxy toplayıcı
-- [argus](https://github.com/Memati8383/argus) — Python OSINT &amp; recon konsolu
-- [silgi](https://github.com/Memati8383/silgi) — Rust/Slint Windows uygulama kaldırıcı
-- [bengu](https://github.com/Memati8383/bengu) — C++/ImGui offset görüntüleyici
-- [steamless](https://github.com/Memati8383/steamless) — C++/DX11 Steam DRM kaldırıcı
-- [SteamForge](https://github.com/Memati8383/SteamForge) — C#/.NET 8 Steam hesap denetleyici
-- [AntigravityNexus](https://github.com/Memati8383/AntigravityNexus) — Rust/Tauri Windows 11 IDE aracı
-- [tengri-theme](https://github.com/Memati8383/tengri-theme) — Monokrom ImGui teması
-
-</td>
-<td width="50%" valign="top">
-
-**Yapay Zekâ &amp; Veri**
-- [turkish-mcu-assistant](https://github.com/Memati8383/turkish-mcu-assistant) — C, gömülü Türkçe NLU
-- [nirengi](https://github.com/Memati8383/nirengi) — Python açık veri haritası
-- [niko-with-gemini](https://github.com/Memati8383/niko-with-gemini) — Python/Gemini/Supabase asistan
-- [rag](https://github.com/Memati8383/rag) — Python RAG soru-cevap
-- [Ataturk-AI-Voice](https://github.com/Memati8383/Ataturk-AI-Voice) — FastAPI + RVC ses klonu
-
-**Mobil &amp; Masaüstü**
-- [HackKeys](https://github.com/Memati8383/HackKeys) — Kotlin çevrimdışı klavye
-- [kadraj](https://github.com/Memati8383/kadraj) — Tauri/Remotion video atölyesi
-- [ScreenShareApp](https://github.com/Memati8383/ScreenShareApp) — Kotlin WebRTC ekran paylaşımı
-- [AutoClicker](https://github.com/Memati8383/AutoClicker) — Kotlin makro kaydedici
-- [Advanced-Text-Editor](https://github.com/Memati8383/Advanced-Text-Editor) — Python metin editörü
-- [metin-editorum](https://github.com/Memati8383/metin-editorum) — Python sade metin editörü
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**Oyun &amp; Web:** [PyCraft](https://github.com/Memati8383/PyCraft) · [Bilardo](https://github.com/Memati8383/Bilardo) · [PyQuest-RPG](https://github.com/Memati8383/PyQuest-RPG) · [PubgClone](https://github.com/Memati8383/PubgClone) · [gazze](https://github.com/Memati8383/gazze) · [MematiPP](https://github.com/Memati8383/MematiPP) · [iloveyou](https://github.com/Memati8383/iloveyou) · [ip_tracer](https://github.com/Memati8383/ip_tracer) · [Instagram-profile-Info](https://github.com/Memati8383/Instagram-profile-Info) · [memati-video-indirici](https://github.com/Memati8383/memati-video-indirici) · [erlik-site](https://github.com/Memati8383/erlik-site)
-
-</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
