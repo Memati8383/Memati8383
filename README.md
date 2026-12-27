@@ -1,8 +1,12 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/images/avatar-hooded-coder-v3-d096ad.jpg" width="160" height="160" alt="Memati 8383" style="border-radius:50%; border:2px solid ff0000;" />
+
 # MEMATI&nbsp;8383
 
 `senior developer` · `security architect`
+
+Low-level'dan yüksek seviyeye — sistemin dibinden arayüze, uçtan uca.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
 
@@ -19,6 +23,9 @@ Siber güvenlik, otomasyon ve sistem programlama üzerine çalışan bir gelişt
 Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, veri, yapay zekâ) kadar uçtan uca çalışırım. Ortadaki katmanı sevmem: ya sistemin dibine inerim ya da kullanıcının gözüne bakarım.
 
 İşin ölçüsü basit: okunur kod, çalışan çıktı, gereksiz hiçbir şey.
+
+`Tengri` · 80 ince ayar, 92 registry anahtarı, MFT analizi
+`argus` · 107 sitede OSINT & recon
 
 </td>
 <td width="42%" valign="top">
