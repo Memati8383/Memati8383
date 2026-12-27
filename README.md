@@ -51,6 +51,7 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 <a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=ff0000" alt="GitHub" /></a>
 <a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=flat-square&logo=instagram&logoColor=ff0000" alt="Instagram" /></a>
+<a href="https://memati8383.github.io/terminal-portfolio/"><img src="https://img.shields.io/badge/Portfolyo-0d0d0d?style=flat-square&logo=gnometerminal&logoColor=ff0000" alt="Terminal Portfolyo" /></a>
 
 </td>
 </tr>
