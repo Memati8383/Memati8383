@@ -169,5 +169,7 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
   <br /><br />
-  <sub>Her satır kod, bir imza değerindedir.</sub>
+
+> _Her satır kod, bir imza değerinde_
+
 </div>
