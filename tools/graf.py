@@ -76,7 +76,7 @@ KUME = [
    ('Servis tespiti', 'Banner ve sürüm', 'Açık portun arkasındaki servisi ve sürümünü parmak izinden çıkarır.', 'goz', (1160, 442)),
    ('Rapor', 'Nmap benzeri çıktı', 'Sonuçları okunaklı bir tabloya döker; Nmap benzeri rapor üretir.', 'kart', (1118, 530))]),
  ('argus', 'argus', 'OSINT & recon konsolu', 'Domain, IP, e-posta, telefon ve kullanıcı adı için 107 sitede arama yapan OSINT konsolu.', 'goz', '#ff6b35', (930, 640), [
-   ('Domain', 'DNS ve kayıtlar', 'Alan adının kayıtlarını ve alt alan adlarını toplar.', 'dunya', (1172, 618)),
+   ('Domain', 'DNS ve kayıtlar', 'Alan adının kayıtlarını ve alt alan adlarını toplar.', 'dunya', (1188, 610)),
    ('IP', 'Konum ve servis', 'IP adresinin konumunu, sahibini ve açık portlarını gösterir.', 'hedef', (1180, 704)),
    ('Kullanıcı', '107 site taraması', 'Aynı kullanıcı adını 107 sitede arar, hesapları listeler.', 'kalem', (984, 754))]),
  ('kadraj', 'kadraj', 'Yerel video atölyesi', 'Tauri 2 kabuğu, Remotion 4 render ve Türkçe TTS ile yerel video atölyesi.', 'klaket', '#ff4d6d', (858, 862), [
@@ -88,7 +88,7 @@ KUME = [
    ('ESP32', 'Wi-Fi li çip', 'ESP32 üzerinde çevrimdışı çalışır; niyeti cihazda anlar.', 'cip', (504, 946)),
    ('51 KB int8', 'Küçük model', 'Model 51 KB; 8 bit e sıkıştırılıp çipin belleğine sığar.', 'agirlik', (618, 1034))]),
  ('hackkeys', 'HackKeys', 'Android klavyesi', 'Geliştirici odaklı, tamamen çevrimdışı Android klavyesi — terminal, SSH, kod.', 'atari', '#c9184a', (342, 868), [
-   ('Terminal', 'Kabuk tuşları', 'Ctrl, Tab, Esc ve okları doğrudan klavyede sunar.', 'atari', (128, 846)),
+   ('Terminal', 'Kabuk tuşları', 'Ctrl, Tab, Esc ve okları doğrudan klavyede sunar.', 'atari', (116, 838)),
    ('SSH', 'Uzak oturum', 'SSH için gerekli tuşları ve kısayolları hazır tutar.', 'dunya', (140, 942)),
    ('Kod', 'Geliştiriciye', 'Parantez, noktalı virgül ve girinti tuşlarına hızlı erişim.', 'kalem', (318, 1020))]),
  ('nirengi', 'nirengi', 'Türkiye açık veri haritası', 'Deprem, uçak, uydu, hava ve trafik verisini tek haritada toplayan açık veri uygulaması.', 'dunya', '#d90429', (350, 640), [
@@ -114,7 +114,7 @@ def ton(h, k, l=1.0):
 def dugumler():
     D = [dict(id='v', tur='daire', r=R0, ad='Memati 8383', detay='Siber güvenlik, otomasyon ve sistem programlama. Masaüstü, Android ve web tarafında açık kaynak araçlar yazıyorum.', ust=None, renk=['#ff2d2d', '#ff6b35'], yazi=yazi('buyuk', 'Memati', 31), genis=V, adres='https://github.com/Memati8383')]
     def kart(id, ad, alt, det, sim, renk, yer, ust, kume, rozet=None, adres=None):
-        a, b = yazi('ad', ad, 17.5), yazi('alt', alt, 13.6); ro = yazi('alt', rozet, 13) if rozet else None; w = 11 + RS * 2 + 11 + max(a[1], b[1]) + 16 + (ro[1] + 30 if ro else 0)
+        a, b = yazi('ad', ad, 17.5), yazi('alt', alt, 13.6); ro = yazi('alt', rozet, 13) if rozet else None; w = 11 + RS * 2 + 11 + max(a[1], b[1]) + 20 + (ro[1] + 38 if ro else 0)
         D.append(dict(id=id, tur='kart', ad=ad, altyazi=alt, detay=det, ust=ust, kume=kume, renk=renk, yazi=a, alt=b, rozet=ro, w=round(w), simge=sim if isinstance(sim, dict) else {'d': S[sim], 'dolu': 0}, genis=yer, adres=adres))
     kart('cx', 'Masaüstü', 'Win32 · DirectX · Tauri', 'Win32, DirectX 11, Dear ImGui, .NET 8, Tauri 2 ve Slint ile masaüstü araçları yazıyorum.', 'kol', ['#ff6b35', '#ff2d2d'], (270, 132), 'v', 'cx')
     kart('tm', 'Mobil & Gömülü', 'Android · ESP32 · Kotlin', 'Android klavye, ESP32/ESP8266 sınıflandırıcı ve gömülü araçlar yazıyorum.', 'cip', ['#ff4d6d', '#c9184a'], (1012, 118), 'v', 'tm')
@@ -214,7 +214,7 @@ def svg(D, B, BOY, y, sabit):
         if y == 'dar': continue
         if u == 'd': m = (m[0], (p[1] + R0 + q[1] - RD) / 2)
         st = '' if sabit else ' style="animation-delay:1.5s"'
-        alt.append(f'<g class="p"{st}><rect x="{n1(m[0]-a)}" y="{n1(m[1]-13)}" width="{n1(a*2)}" height="26" rx="9" fill="#1a1113" stroke="#fff" stroke-opacity=".08"/><path transform="translate({n1(m[0]-z[1]/2)} {n1(m[1]+4.6)})" d="{z[0]}" fill="#e8d6d6"/></g>')
+        alt.append(f'<g class="p"{st}><rect x="{n1(m[0]-a)}" y="{n1(m[1]-13)}" width="{n1(a*2)}" height="26" rx="9" fill="#1a1113" stroke="#fff" stroke-opacity=".16"/><path transform="translate({n1(m[0]-z[1]/2)} {n1(m[1]+4.6)})" d="{z[0]}" fill="#ffffff"/></g>')
     for i, n in enumerate(D):
         x, v = n[y]; st = '' if sabit else f' style="animation-delay:{bas[n["id"]]:.2f}s"'; yu = '' if sabit else f' class="y" style="animation-delay:-{i * 1.7 % 8:.1f}s"'; a, b = n['renk']
         if n['tur'] == 'daire':
@@ -234,7 +234,7 @@ def svg(D, B, BOY, y, sabit):
         ust.append(f'<g{yu}><g class="n"{st}><rect x="{n1(X)}" y="{n1(Y+3)}" width="{n["w"]}" height="{H}" rx="15" fill="#000" opacity=".34"/><rect x="{n1(X)}" y="{n1(Y)}" width="{n["w"]}" height="{H}" rx="15" fill="url(#k)"/>'
                    f'<rect x="{n1(X+.5)}" y="{n1(Y+.5)}" width="{n["w"]-1}" height="{H-1}" rx="14.5" fill="{a}" fill-opacity="{.13 if kume else .065}" stroke="{a}" stroke-opacity="{.5 if kume else .24}"/>'
                    f'<circle cx="{n1(sx)}" cy="{v}" r="{RS+2}" fill="none" stroke="{a}" stroke-opacity=".16" stroke-width="7"/><circle cx="{n1(sx)}" cy="{v}" r="{RS}" fill="{a}" fill-opacity=".2" stroke="{a}" stroke-width="2.2"/>'
-                   f'<path transform="translate({n1(sx-9)} {n1(v-9)}) scale(.75)" d="{s["d"]}" {si}/><path transform="translate({n1(tx)} {n1(v-2.6)})" d="{n["yazi"][0]}" fill="#fff"/><path transform="translate({n1(tx)} {n1(v+15.4)})" d="{n["alt"][0]}" fill="#c7a9ab"/>{ro}</g></g>')
+                   f'<path transform="translate({n1(sx-9)} {n1(v-9)}) scale(.75)" d="{s["d"]}" {si}/><path transform="translate({n1(tx)} {n1(v-2.6)})" d="{n["yazi"][0]}" fill="#fff"/><path transform="translate({n1(tx)} {n1(v+15.4)})" d="{n["alt"][0]}" fill="#d7b8ba"/>{ro}</g></g>')
     et = 'Memati 8383: ' + ', '.join(f'{k[1]}' for k in KUME)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{et}"><defs>{"".join(defs)}</defs>' + (f'<style>{"".join(css)}</style>' if css else '') +
             f'<g clip-path="url(#c)"><image class="du" width="{w*1.08:.0f}" height="{h*1.06:.0f}" preserveAspectRatio="none" href="data:image/jpeg;base64,{duman(w // 3, h // 3)}"/><rect width="{w}" height="{h}" fill="url(#a)"/><g class="ka">{"".join(alt)}{"".join(ust)}</g><rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="13.500" fill="none" stroke="#fff" stroke-opacity=".07"/></g></svg>')
