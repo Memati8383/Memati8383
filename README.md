@@ -62,20 +62,17 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 **Dil dağılımı**
 
 ```
-Python     ██████████████████████ 19.8%
-C#         █████████████████████░ 19.3%
-C++        ██████████████████░░░░ 16.6%
-JavaScript ████████░░░░░░░░░░░░░░  7.1%
-Rust       ████████░░░░░░░░░░░░░░  6.8%
-Kotlin     ███████░░░░░░░░░░░░░░░  6.7%
-TypeScript ███████░░░░░░░░░░░░░░░  5.9%
+Python     ████████████████████████  19.8%
+C#         ███████████████████████░  19.3%
+C++        ████████████████████░░░░  16.6%
+JavaScript █████████░░░░░░░░░░░░░░░   7.1%
+Rust       ████████░░░░░░░░░░░░░░░░   6.8%
+Kotlin     ████████░░░░░░░░░░░░░░░░   6.7%
+TypeScript ███████░░░░░░░░░░░░░░░░░   5.9%
 ```
 
 <br />
 
-<a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=ff0000" alt="GitHub" /></a>
-<a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=flat-square&logo=instagram&logoColor=ff0000" alt="Instagram" /></a>
-<a href="https://memati8383.github.io/terminal-portfolio/"><img src="https://img.shields.io/badge/Portfolyo-0d0d0d?style=flat-square&logo=gnometerminal&logoColor=ff0000" alt="Terminal Portfolyo" /></a>
 
 </td>
 </tr>
@@ -202,8 +199,15 @@ TypeScript ███████░░░░░░░░░░░░░░░  5
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
-  <br /><br />
+
+### Bana ulaş
+
+<a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=ff0000" alt="GitHub" /></a>
+<a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=flat-square&logo=instagram&logoColor=ff0000" alt="Instagram" /></a>
+<a href="https://memati8383.github.io/terminal-portfolio/"><img src="https://img.shields.io/badge/Portfolyo-0d0d0d?style=flat-square&logo=gnometerminal&logoColor=ff0000" alt="Terminal Portfolyo" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
+<br /><br />
 
 > _Her satır kod, bir imza değerinde_
 
