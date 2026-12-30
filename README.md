@@ -1,12 +1,3 @@
-<p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/graf-dar-sabit.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/graf-sabit.svg">
-  <source media="(max-width: 640px)" srcset="assets/graf-dar.svg">
-  <img src="assets/graf.svg" width="100%" alt="Memati 8383: projeler ve kullandığım araçlar">
-</picture>
-</p>
-
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/images/avatar-dark-v2.svg#gh-dark-mode-only" width="180" height="180" alt="Memati 8383" />
@@ -21,6 +12,15 @@ Low-level'dan yüksek seviyeye — sistemin dibinden arayüze, uçtan uca.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
 
 </div>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/graf-dar-sabit.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/graf-sabit.svg">
+  <source media="(max-width: 640px)" srcset="assets/graf-dar.svg">
+  <img src="assets/graf.svg" width="100%" alt="Memati 8383: projeler ve kullandığım araçlar">
+</picture>
+</p>
 
 <table width="100%">
 <tr>
