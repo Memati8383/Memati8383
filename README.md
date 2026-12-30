@@ -145,19 +145,6 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 </table>
 
 <div align="center">
-
-### Projelerde neler var
-
-</div>
-
-<a href="https://github.com/Memati8383">
-<picture>
-  <source media="(max-width: 640px)" srcset="assets/projeler-dar.svg">
-  <img src="assets/projeler.svg" width="100%" alt="nmapi, argus, kadraj, turkish-mcu-assistant, HackKeys, nirengi ve Yığın — her projenin ne yaptığı">
-</picture>
-</a>
-
-<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
 </div>
 
