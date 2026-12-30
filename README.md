@@ -59,7 +59,17 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 <br />
 
-**Dil dağılımı** — `Python 19.8%` · `C# 19.3%` · `C++ 16.6%` · `JavaScript 7.1%` · `Rust 6.8%` · `Kotlin 6.7%` · `TypeScript 5.9%`
+**Dil dağılımı**
+
+```
+Python     ██████████████████████ 19.8%
+C#         █████████████████████░ 19.3%
+C++        ██████████████████░░░░ 16.6%
+JavaScript ████████░░░░░░░░░░░░░░  7.1%
+Rust       ████████░░░░░░░░░░░░░░  6.8%
+Kotlin     ███████░░░░░░░░░░░░░░░  6.7%
+TypeScript ███████░░░░░░░░░░░░░░░  5.9%
+```
 
 <br />
 
