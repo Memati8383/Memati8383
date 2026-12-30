@@ -55,7 +55,8 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 **Masaüstü & Sistem**
 
-<img src="https://img.shields.io/badge/Win32-0d0d0d?style=flat-square" alt="Win32" /> <img src="https://img.shields.io/badge/DirectX%2011-0d0d0d?style=flat-square" alt="DirectX 11" /> <img src="https://img.shields.io/badge/Dear%20ImGui-0d0d0d?style=flat-square" alt="Dear ImGui" /> <img src="https://img.shields.io/badge/.NET%208-0d0d0d?style=flat-square&logo=dotnet&logoColor=ff0000" alt=".NET 8" /> <img src="https://img.shields.io/badge/Tauri%202-0d0d0d?style=flat-square&logo=tauri&logoColor=ff0000" alt="Tauri 2" /> <img src="https://img.shields.io/badge/Slint-0d0d0d?style=flat-square&logo=slint&logoColor=ff0000" alt="Slint" />
+<img src="https://img.shields.io/badge/Win32-0d0d0d?style=flat-square" alt="Win32" /> <img src="https://img.shields.io/badge/DirectX%2011-0d0d0d?style=flat-square" alt="DirectX 11" /> <img src="https://img.shields.io/badge/Dear%20ImGui-0d0d0d?style=flat-square" alt="Dear ImGui" /><br />
+<img src="https://img.shields.io/badge/.NET%208-0d0d0d?style=flat-square&logo=dotnet&logoColor=ff0000" alt=".NET 8" /> <img src="https://img.shields.io/badge/Tauri%202-0d0d0d?style=flat-square&logo=tauri&logoColor=ff0000" alt="Tauri 2" /> <img src="https://img.shields.io/badge/Slint-0d0d0d?style=flat-square&logo=slint&logoColor=ff0000" alt="Slint" />
 
 **Mobil & Web**
 
@@ -70,13 +71,13 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 **Dil dağılımı**
 
 ```
-Python     ████████████████████████  19.8%
-C#         ███████████████████████░  19.3%
-C++        ████████████████████░░░░  16.6%
-JavaScript █████████░░░░░░░░░░░░░░░   7.1%
-Rust       ████████░░░░░░░░░░░░░░░░   6.8%
-Kotlin     ████████░░░░░░░░░░░░░░░░   6.7%
-TypeScript ███████░░░░░░░░░░░░░░░░░   5.9%
+Python     ████████████████████████   19.8%
+C#         ███████████████████████    19.3%
+C++        ████████████████████       16.6%
+JavaScript █████████                   7.1%
+Rust       ████████                    6.8%
+Kotlin     ████████                    6.7%
+TypeScript ███████                     5.9%
 ```
 
 <br />
