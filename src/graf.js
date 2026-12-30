@@ -13,7 +13,7 @@ let cizici;
 try { cizici = new WebGLRenderer({ canvas: kanvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: KAYIT }); } catch {
   kanvas.remove(); ipucu.remove(); const y = $('#yedek'); y.src = innerWidth / innerHeight < .8 ? 'assets/graf-dar.svg' : 'assets/graf.svg'; y.style.display = 'block'; throw new Error('WebGL yok');
 }
-cizici.setClearColor(0x141519); cizici.sortObjects = true;
+cizici.setClearColor(0x140d0e); cizici.sortObjects = true;
 const sahne = new Scene(), kam = new PerspectiveCamera(32, 1, 10, 9000), tanF = Math.tan(16 * PI / 180);
 const ortak = { uT: { value: 0 }, uEkran: { value: new Vector2(1, 1) }, uOran: { value: 1 }, uAcilis: { value: 0 }, uKam: { value: new Vector3() }, uHiz: { value: new Vector2() }, uGren: { value: KAYIT ? 0 : 1 } };
 
@@ -38,15 +38,15 @@ void ust(inout vec4 c,vec3 r,float a){float o=a+c.a*(1.-a);c.rgb=o>0.?(r*a+c.rgb
 const SON = 'c.a*=mix(.24,1.,uIsik)*uBelir;gl_FragColor=vec4(c.rgb*mix(.75,1.,uIsik),c.a);}';
 const KART = `${BAS}uniform float uKume;void main(){vec4 c=vec4(0.);vec2 k=uBoy*.5-14.;vec2 q=abs(vP)-k+15.;float d=length(max(q,0.))+min(max(q.x,q.y),0.)-15.;
 vec2 g=abs(vP+vec2(0.,4.))-k+15.;float s=length(max(g,0.))+min(max(g.x,g.y),0.)-15.;ust(c,vec3(0.),(1.-smoothstep(-5.,9.,s))*.42);ust(c,uR1,(1.-smoothstep(0.,13.,abs(d)))*.16*uUzer);
-ust(c,mix(vec3(.088,.092,.108),vec3(.143,.15,.174),vP.y/(2.*k.y)+.5),dolu(d));ust(c,uR1,dolu(d)*(.06+.065*uKume+.09*uUzer));
+ust(c,mix(vec3(.113,.063,.067),vec3(.165,.096,.102),vP.y/(2.*k.y)+.5),dolu(d));ust(c,uR1,dolu(d)*(.06+.065*uKume+.09*uUzer));
 float f=vP.x*.018+vP.y*.03-uT*.6+uFaz;ust(c,ton(f),cizgi(d+.6,.5)*(.26+.26*uKume+.42*uUzer));
 float r=length(vP-vec2(-k.x+${11 + G.rs}.,0.));ust(c,uR1,exp(-pow((r-${G.rs}.)/4.6,2.))*(.3+.08*sin(uT*.9+uFaz)+.2*uUzer));ust(c,uR1,dolu(r-${G.rs}.)*.2);ust(c,ton(f+1.2),cizgi(r-${G.rs}.,1.7));
-vec3 t=texture2D(uDoku,vP/uBoy+.5).rgb;ust(c,mix(uR1,vec3(1.),.14),t.g);ust(c,vec3(.665,.69,.73),t.b);ust(c,vec3(1.),t.r);${SON}`;
+vec3 t=texture2D(uDoku,vP/uBoy+.5).rgb;ust(c,mix(uR1,vec3(1.),.14),t.g);ust(c,vec3(.72,.63,.64),t.b);ust(c,vec3(1.),t.r);${SON}`;
 const DAIRE = `${BAS}uniform vec3 uYay[${KN}];uniform float uR,uCok;void main(){vec4 c=vec4(0.);float r=length(vP),a=atan(vP.y,vP.x),n=.5+.5*sin(uT*.6+uFaz);float w=fract((1.5707963-a+uT*.16)/6.2831853);
-vec3 h=mix(mix(uR1,vec3(1.,.604,.239),smoothstep(0.,.5,abs(fract(w+.1)*2.-1.))),uR2,smoothstep(.5,1.,abs(fract(w+.1)*2.-1.)));float ara=1.;
+vec3 h=mix(mix(uR1,vec3(1.,.36,.25),smoothstep(0.,.5,abs(fract(w+.1)*2.-1.))),uR2,smoothstep(.5,1.,abs(fract(w+.1)*2.-1.)));float ara=1.;
 if(uCok>.5){float s=w*${KN}.;int j=int(floor(s));for(int i=0;i<${KN};i++)if(i==j)h=uYay[i];float e=min(fract(s),1.-fract(s))*6.2831853/${KN}.*uR;ara=smoothstep(3.,4.5,e);}
 ust(c,h,exp(-pow((r-uR)/13.,2.))*(.24+.06*n+.12*uUzer));ust(c,h,exp(-pow((r-uR)/34.,2.))*.075);ust(c,vec3(1.),cizgi(r-uR-13.,.5)*.1);
-ust(c,mix(vec3(.088,.092,.108),vec3(.15,.157,.18),vP.y/(2.*uR)+.5),dolu(r-uR));ust(c,h,cizgi(r-uR,3.4)*ara);ust(c,vec3(1.),texture2D(uDoku,vP/uBoy+.5).r);${SON}`;
+ust(c,mix(vec3(.113,.063,.067),vec3(.17,.1,.105),vP.y/(2.*uR)+.5),dolu(r-uR));ust(c,h,cizgi(r-uR,3.4)*ara);ust(c,vec3(1.),texture2D(uDoku,vP/uBoy+.5).r);${SON}`;
 
 const kare = new PlaneGeometry(1, 1), renk = (h) => { const c = new Color(); c.setStyle(h, NoColorSpace); return new Vector3(c.r, c.g, c.b); };
 for (const d of D) {

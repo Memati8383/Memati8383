@@ -69,33 +69,33 @@ S = {
 # kimlik, ad, alt satır, detay, simge, geniş yer, [rozet], [adres]
 OYUN = 'https://github.com/Memati8383'
 KUME = [
- ('nmapi', 'nmapi', 'Ağ ve port tarayıcı', 'Rust ile yazılmış ağ ve port tarayıcı: TCP/UDP/SYN taraması, servis tespiti ve Nmap benzeri raporlar.', 'hedef', '#ff5470', (905, 410), [
+ ('nmapi', 'nmapi', 'Ağ ve port tarayıcı', 'Rust ile yazılmış ağ ve port tarayıcı: TCP/UDP/SYN taraması, servis tespiti ve Nmap benzeri raporlar.', 'hedef', '#ff2d2d', (905, 410), [
    ('TCP tarama', 'El sıkışma', 'Tam TCP el sıkışmasıyla açık portları bulur; bağlantı kurar ve yanıtı ölçer.', 'yol', (1000, 268)),
    ('UDP tarama', 'Yanıtsız tarama', 'UDP portlarına paket yollar, yanıt gelmeyen portları da değerlendirir.', 'gemi', (782, 300)),
    ('SYN tarama', 'Yarı açık tarama', 'Tam bağlantı kurmadan SYN gönderir, portun açık olup olmadığını okur.', 'jet', (1148, 352)),
    ('Servis tespiti', 'Banner ve sürüm', 'Açık portun arkasındaki servisi ve sürümünü parmak izinden çıkarır.', 'goz', (1160, 442)),
    ('Rapor', 'Nmap benzeri çıktı', 'Sonuçları okunaklı bir tabloya döker; Nmap benzeri rapor üretir.', 'kart', (1118, 530))]),
- ('argus', 'argus', 'OSINT & recon konsolu', 'Domain, IP, e-posta, telefon ve kullanıcı adı için 107 sitede arama yapan OSINT konsolu.', 'goz', '#ff9a3d', (930, 640), [
+ ('argus', 'argus', 'OSINT & recon konsolu', 'Domain, IP, e-posta, telefon ve kullanıcı adı için 107 sitede arama yapan OSINT konsolu.', 'goz', '#ff6b35', (930, 640), [
    ('Domain', 'DNS ve kayıtlar', 'Alan adının kayıtlarını ve alt alan adlarını toplar.', 'dunya', (1172, 618)),
    ('IP', 'Konum ve servis', 'IP adresinin konumunu, sahibini ve açık portlarını gösterir.', 'hedef', (1180, 704)),
    ('Kullanıcı', '107 site taraması', 'Aynı kullanıcı adını 107 sitede arar, hesapları listeler.', 'kalem', (984, 754))]),
- ('kadraj', 'kadraj', 'Yerel video atölyesi', 'Tauri 2 kabuğu, Remotion 4 render ve Türkçe TTS ile yerel video atölyesi.', 'klaket', '#45d483', (858, 862), [
+ ('kadraj', 'kadraj', 'Yerel video atölyesi', 'Tauri 2 kabuğu, Remotion 4 render ve Türkçe TTS ile yerel video atölyesi.', 'klaket', '#ff4d6d', (858, 862), [
    ('Tauri 2', 'Masaüstü kabuk', 'Uygulamanın çerçevesi; küçük, hızlı ve yerel.', 'ev', (1100, 838)),
    ('Remotion 4', 'Kodla render', 'Sahneler React ile yazılır, Remotion ile kare kare render alınır.', 'klaket', (1124, 934)),
    ('Türkçe TTS', 'Yerel seslendirme', 'Metin Türkçe sese çevrilir; seslendirme yerelde kalır.', 'kalem', (990, 1012)),
    ('Yerel', 'İnternetsiz', 'Render ve seslendirme kendi makinende, dışarıya veri gitmeden yürür.', 'atari', (800, 1036))]),
- ('mcu', 'turkish-mcu-assistant', 'Türkçe niyet sınıflandırıcı', 'ESP32/ESP8266 için çevrimdışı, 51 KB int8 Türkçe niyet sınıflandırıcı.', 'cip', '#4cc9ff', (600, 786), [
+ ('mcu', 'turkish-mcu-assistant', 'Türkçe niyet sınıflandırıcı', 'ESP32/ESP8266 için çevrimdışı, 51 KB int8 Türkçe niyet sınıflandırıcı.', 'cip', '#e63946', (600, 786), [
    ('ESP32', 'Wi-Fi li çip', 'ESP32 üzerinde çevrimdışı çalışır; niyeti cihazda anlar.', 'cip', (504, 946)),
    ('51 KB int8', 'Küçük model', 'Model 51 KB; 8 bit e sıkıştırılıp çipin belleğine sığar.', 'agirlik', (618, 1034))]),
- ('hackkeys', 'HackKeys', 'Android klavyesi', 'Geliştirici odaklı, tamamen çevrimdışı Android klavyesi — terminal, SSH, kod.', 'atari', '#ffd23f', (342, 868), [
+ ('hackkeys', 'HackKeys', 'Android klavyesi', 'Geliştirici odaklı, tamamen çevrimdışı Android klavyesi — terminal, SSH, kod.', 'atari', '#c9184a', (342, 868), [
    ('Terminal', 'Kabuk tuşları', 'Ctrl, Tab, Esc ve okları doğrudan klavyede sunar.', 'atari', (128, 846)),
    ('SSH', 'Uzak oturum', 'SSH için gerekli tuşları ve kısayolları hazır tutar.', 'dunya', (140, 942)),
    ('Kod', 'Geliştiriciye', 'Parantez, noktalı virgül ve girinti tuşlarına hızlı erişim.', 'kalem', (318, 1020))]),
- ('nirengi', 'nirengi', 'Türkiye açık veri haritası', 'Deprem, uçak, uydu, hava ve trafik verisini tek haritada toplayan açık veri uygulaması.', 'dunya', '#b07cff', (350, 640), [
+ ('nirengi', 'nirengi', 'Türkiye açık veri haritası', 'Deprem, uçak, uydu, hava ve trafik verisini tek haritada toplayan açık veri uygulaması.', 'dunya', '#d90429', (350, 640), [
    ('Deprem', 'Sismik veri', 'Son depremler haritada; büyüklük ve derinlik birlikte.', 'agirlik', (128, 560)),
    ('Uçak', 'Canlı uçuşlar', 'ADS-B uçuşları haritada canlı izlenir.', 'jet', (106, 654)),
    ('Uydu & Hava', 'Yörünge ve gökyüzü', 'Uydu geçişleri, hava ve trafik katmanları.', 'kar', (150, 748))]),
- ('yigin', 'Yığın', 'Diller ve araçlar', 'Günlük işin içindeki diller, masaüstü ve altyapı.', 'zar', '#ff7ac8', (374, 412), [
+ ('yigin', 'Yığın', 'Diller ve araçlar', 'Günlük işin içindeki diller, masaüstü ve altyapı.', 'zar', '#ff5a5a', (374, 412), [
    ('Diller', 'Python · C++ · Rust', 'Python, C++, C#, Kotlin, Rust ve TypeScript.', 'kalem', (420, 286)),
    ('Win32 & .NET', 'DirectX · ImGui · Slint', 'Win32, DirectX 11, Dear ImGui, .NET 8, Tauri 2, Slint.', 'ev', (184, 322)),
    ('Altyapı', 'Linux · Docker', 'Linux, Docker, Git ve Bash.', 'cip', (126, 424))]),
@@ -112,14 +112,14 @@ def ton(h, k, l=1.0):
 
 
 def dugumler():
-    D = [dict(id='v', tur='daire', r=R0, ad='Memati 8383', detay='Siber güvenlik, otomasyon ve sistem programlama. Masaüstü, Android ve web tarafında açık kaynak araçlar yazıyorum.', ust=None, renk=['#ff5470', '#ffd23f'], yazi=yazi('buyuk', 'Memati', 31), genis=V, adres='https://github.com/Memati8383')]
+    D = [dict(id='v', tur='daire', r=R0, ad='Memati 8383', detay='Siber güvenlik, otomasyon ve sistem programlama. Masaüstü, Android ve web tarafında açık kaynak araçlar yazıyorum.', ust=None, renk=['#ff2d2d', '#ff6b35'], yazi=yazi('buyuk', 'Memati', 31), genis=V, adres='https://github.com/Memati8383')]
     def kart(id, ad, alt, det, sim, renk, yer, ust, kume, rozet=None, adres=None):
         a, b = yazi('ad', ad, 17.5), yazi('alt', alt, 13.6); ro = yazi('alt', rozet, 13) if rozet else None; w = 11 + RS * 2 + 11 + max(a[1], b[1]) + 16 + (ro[1] + 30 if ro else 0)
         D.append(dict(id=id, tur='kart', ad=ad, altyazi=alt, detay=det, ust=ust, kume=kume, renk=renk, yazi=a, alt=b, rozet=ro, w=round(w), simge=sim if isinstance(sim, dict) else {'d': S[sim], 'dolu': 0}, genis=yer, adres=adres))
-    kart('cx', 'Masaüstü', 'Win32 · DirectX · Tauri', 'Win32, DirectX 11, Dear ImGui, .NET 8, Tauri 2 ve Slint ile masaüstü araçları yazıyorum.', 'kol', ['#5b9dff', '#7b6cff'], (270, 132), 'v', 'cx')
-    kart('tm', 'Mobil & Gömülü', 'Android · ESP32 · Kotlin', 'Android klavye, ESP32/ESP8266 sınıflandırıcı ve gömülü araçlar yazıyorum.', 'cip', ['#2fd6b0', '#7be05a'], (1012, 118), 'v', 'tm')
+    kart('cx', 'Masaüstü', 'Win32 · DirectX · Tauri', 'Win32, DirectX 11, Dear ImGui, .NET 8, Tauri 2 ve Slint ile masaüstü araçları yazıyorum.', 'kol', ['#ff6b35', '#ff2d2d'], (270, 132), 'v', 'cx')
+    kart('tm', 'Mobil & Gömülü', 'Android · ESP32 · Kotlin', 'Android klavye, ESP32/ESP8266 sınıflandırıcı ve gömülü araçlar yazıyorum.', 'cip', ['#ff4d6d', '#c9184a'], (1012, 118), 'v', 'tm')
     say = sum(len(k[7]) for k in KUME)
-    D.append(dict(id='d', tur='daire', r=RD, ad='Proje Ağı', detay=f'Açık kaynak projeler. İçinde {say} özellik ve {len(KUME)} proje var.', ust='v', kume='d', renk=['#ff5470', '#4cc9ff'], yazi=yazi('buyuk', 'Proje', 27), alt=yazi('buyuk', 'Ağı', 27), genis=DU, adres=OYUN))
+    D.append(dict(id='d', tur='daire', r=RD, ad='Proje Ağı', detay=f'Açık kaynak projeler. İçinde {say} özellik ve {len(KUME)} proje var.', ust='v', kume='d', renk=['#ff2d2d', '#ff6b35'], yazi=yazi('buyuk', 'Proje', 27), alt=yazi('buyuk', 'Ağı', 27), genis=DU, adres=OYUN))
     for kid, ad, alt, det, sim, renk, yer, uye in KUME:
         kart(kid, ad, alt, det, sim, [ton(renk, 0, 1.06), ton(renk, .055)], yer, 'd', kid, f'{len(uye)} özellik')
         for i, (a, b, de, si, y) in enumerate(uye): kart(f'{kid}{i}', a, b, de, si, [ton(renk, (i - 1.5) * .018, 1.06), ton(renk, .06 + i * .012)], y, kid, kid)
@@ -184,16 +184,16 @@ def duman(w, h, tohum=5):
     """Katmanlı gürültüden füme duman; tek renk, küçük JPEG."""
     r = np.random.default_rng(tohum); a = np.zeros((h, w))
     for k, g in ((4, 1.0), (9, .62), (19, .34), (40, .17), (80, .08)): a += g * np.asarray(Image.fromarray((r.random((max(2, round(k * h / w)) + 2, k + 2)) * 255).astype('uint8')).resize((w, h), Image.BICUBIC), float) / 255
-    a = (a - a.min()) / (a.max() - a.min()); a = np.clip((a - .22) / .7, 0, 1) ** 1.35; im = Image.fromarray(np.stack([21 + a * 27, 22 + a * 28, 25 + a * 30], -1).astype('uint8')).filter(ImageFilter.GaussianBlur(3))
+    a = (a - a.min()) / (a.max() - a.min()); a = np.clip((a - .22) / .7, 0, 1) ** 1.35; im = Image.fromarray(np.stack([20 + a * 44, 11 + a * 18, 13 + a * 20], -1).astype('uint8')).filter(ImageFilter.GaussianBlur(3))
     b = io.BytesIO(); im.save(b, 'JPEG', quality=62, optimize=True); return base64.b64encode(b.getvalue()).decode()
 
 
 def svg(D, B, BOY, y, sabit):
     w, h = BOY[y]; kim = {n['id']: n for n in D}; n1 = lambda v: f'{v:.1f}'.rstrip('0').rstrip('.'); defs, css, alt, ust = [], [], [], []
     vx, vy = kim['v'][y]; dx, dy = kim['d'][y]
-    defs.append('<linearGradient id="k" x2="0" y2="1"><stop stop-color="#24262c"/><stop offset="1" stop-color="#17181c"/></linearGradient><radialGradient id="n"><stop stop-color="#fff"/><stop offset=".22" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
-                '<pattern id="a" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M32 29.500v5M29.500 32h5" stroke="#d5dae0" stroke-opacity=".34"/></pattern>'
-                f'<linearGradient id="gv" x2="1" y2="1"><stop stop-color="#ff5470"/><stop offset=".5" stop-color="#ff9a3d"/><stop offset="1" stop-color="#ffd23f"/></linearGradient><clipPath id="c"><rect width="{w}" height="{h}" rx="14"/></clipPath>')
+    defs.append('<linearGradient id="k" x2="0" y2="1"><stop stop-color="#2a1a1c"/><stop offset="1" stop-color="#1a1113"/></linearGradient><radialGradient id="n"><stop stop-color="#fff"/><stop offset=".22" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+                '<pattern id="a" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M32 29.500v5M29.500 32h5" stroke="#e0c9c9" stroke-opacity=".34"/></pattern>'
+                f'<linearGradient id="gv" x2="1" y2="1"><stop stop-color="#ff2d2d"/><stop offset=".5" stop-color="#ff6b35"/><stop offset="1" stop-color="#ff8e53"/></linearGradient><clipPath id="c"><rect width="{w}" height="{h}" rx="14"/></clipPath>')
     if not sabit:
         css += ['@keyframes be{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}.n{transform-box:fill-box;transform-origin:center;animation:be .7s cubic-bezier(.2,1.2,.4,1) both}', '@keyframes ci{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}.b{stroke-dasharray:100;animation:ci 1s cubic-bezier(.4,0,.2,1) both}',
                 '@keyframes so{from{opacity:0}to{opacity:1}}.p{animation:so 1s both}', '@keyframes yu{50%{transform:translateY(-3px)}}.y{animation:yu 8s ease-in-out infinite}', '@keyframes don{to{transform:rotate(360deg)}}.d{transform-box:fill-box;transform-origin:center;animation:don 26s linear infinite}',
@@ -214,7 +214,7 @@ def svg(D, B, BOY, y, sabit):
         if y == 'dar': continue
         if u == 'd': m = (m[0], (p[1] + R0 + q[1] - RD) / 2)
         st = '' if sabit else ' style="animation-delay:1.5s"'
-        alt.append(f'<g class="p"{st}><rect x="{n1(m[0]-a)}" y="{n1(m[1]-13)}" width="{n1(a*2)}" height="26" rx="9" fill="#15161a" stroke="#fff" stroke-opacity=".08"/><path transform="translate({n1(m[0]-z[1]/2)} {n1(m[1]+4.6)})" d="{z[0]}" fill="#dfe3e8"/></g>')
+        alt.append(f'<g class="p"{st}><rect x="{n1(m[0]-a)}" y="{n1(m[1]-13)}" width="{n1(a*2)}" height="26" rx="9" fill="#1a1113" stroke="#fff" stroke-opacity=".08"/><path transform="translate({n1(m[0]-z[1]/2)} {n1(m[1]+4.6)})" d="{z[0]}" fill="#e8d6d6"/></g>')
     for i, n in enumerate(D):
         x, v = n[y]; st = '' if sabit else f' style="animation-delay:{bas[n["id"]]:.2f}s"'; yu = '' if sabit else f' class="y" style="animation-delay:-{i * 1.7 % 8:.1f}s"'; a, b = n['renk']
         if n['tur'] == 'daire':
@@ -234,19 +234,19 @@ def svg(D, B, BOY, y, sabit):
         ust.append(f'<g{yu}><g class="n"{st}><rect x="{n1(X)}" y="{n1(Y+3)}" width="{n["w"]}" height="{H}" rx="15" fill="#000" opacity=".34"/><rect x="{n1(X)}" y="{n1(Y)}" width="{n["w"]}" height="{H}" rx="15" fill="url(#k)"/>'
                    f'<rect x="{n1(X+.5)}" y="{n1(Y+.5)}" width="{n["w"]-1}" height="{H-1}" rx="14.5" fill="{a}" fill-opacity="{.13 if kume else .065}" stroke="{a}" stroke-opacity="{.5 if kume else .24}"/>'
                    f'<circle cx="{n1(sx)}" cy="{v}" r="{RS+2}" fill="none" stroke="{a}" stroke-opacity=".16" stroke-width="7"/><circle cx="{n1(sx)}" cy="{v}" r="{RS}" fill="{a}" fill-opacity=".2" stroke="{a}" stroke-width="2.2"/>'
-                   f'<path transform="translate({n1(sx-9)} {n1(v-9)}) scale(.75)" d="{s["d"]}" {si}/><path transform="translate({n1(tx)} {n1(v-2.6)})" d="{n["yazi"][0]}" fill="#fff"/><path transform="translate({n1(tx)} {n1(v+15.4)})" d="{n["alt"][0]}" fill="#a9b0ba"/>{ro}</g></g>')
+                   f'<path transform="translate({n1(sx-9)} {n1(v-9)}) scale(.75)" d="{s["d"]}" {si}/><path transform="translate({n1(tx)} {n1(v-2.6)})" d="{n["yazi"][0]}" fill="#fff"/><path transform="translate({n1(tx)} {n1(v+15.4)})" d="{n["alt"][0]}" fill="#c7a9ab"/>{ro}</g></g>')
     et = 'Memati 8383: ' + ', '.join(f'{k[1]}' for k in KUME)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{et}"><defs>{"".join(defs)}</defs>' + (f'<style>{"".join(css)}</style>' if css else '') +
             f'<g clip-path="url(#c)"><image class="du" width="{w*1.08:.0f}" height="{h*1.06:.0f}" preserveAspectRatio="none" href="data:image/jpeg;base64,{duman(w // 3, h // 3)}"/><rect width="{w}" height="{h}" fill="url(#a)"/><g class="ka">{"".join(alt)}{"".join(ust)}</g><rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="13.500" fill="none" stroke="#fff" stroke-opacity=".07"/></g></svg>')
 
 
 KISI = [
- ('github', 'GitHub', 'Memati8383', '#ff5470', '#ffd23f', 'https://github.com/Memati8383'),
- ('instagram', 'Instagram', 'ferit22901', '#ff7ac8', '#eb459e', 'https://instagram.com/ferit22901'),
- ('terminal', 'Terminal Portfolyo', 'memati8383.github.io', '#4cc9ff', '#5b9dff', 'https://memati8383.github.io/terminal-portfolio/'),
+ ('github', 'GitHub', 'Memati8383', '#ff2d2d', '#ff6b35', 'https://github.com/Memati8383'),
+ ('instagram', 'Instagram', 'ferit22901', '#ff4d6d', '#c9184a', 'https://instagram.com/ferit22901'),
+ ('terminal', 'Terminal Portfolyo', 'memati8383.github.io', '#ff6b35', '#ff2d2d', 'https://memati8383.github.io/terminal-portfolio/'),
 ]
 n1 = lambda v: f'{v:.1f}'.rstrip('0').rstrip('.')
-ZEMIN = '<linearGradient id="k" x2="0" y2="1"><stop stop-color="#24262c"/><stop offset="1" stop-color="#17181c"/></linearGradient>'
+ZEMIN = '<linearGradient id="k" x2="0" y2="1"><stop stop-color="#2a1a1c"/><stop offset="1" stop-color="#1a1113"/></linearGradient>'
 
 
 def ciz(f, t, x, y, boy, renk, ara=0.0): return f'<path transform="translate({n1(x)} {n1(y)})" d="{yazi(f, t, boy, ara)[0]}" fill="{renk}"/>'
@@ -286,7 +286,7 @@ def kisiler():
         w, h = 276, 70; ic = simgele(marka(kid), 38, 35, 20)
         s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{ad}: {alt}"><defs>{ZEMIN}<linearGradient id="g" x2="1"><stop stop-color="{a}" stop-opacity=".22"/><stop offset="1" stop-color="{b}" stop-opacity=".07"/></linearGradient></defs>'
              f'<rect width="{w}" height="{h}" rx="16" fill="url(#k)"/><rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="15.5" fill="url(#g)" stroke="{a}" stroke-opacity=".46"/>{halka(38, 35, 19, a, ic)}'
-             f'{ciz("ad", alt, 71, 33, 18.5, "#fff")}{ciz("alt", ad, 71, 51.5, 13.8, "#a9b0ba")}<path d="M{w-31} 40L{w-21} 30M{w-29} 30h8v8" fill="none" stroke="{a}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+             f'{ciz("ad", alt, 71, 33, 18.5, "#fff")}{ciz("alt", ad, 71, 51.5, 13.8, "#c7a9ab")}<path d="M{w-31} 40L{w-21} 30M{w-29} 30h8v8" fill="none" stroke="{a}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
         open(f'{KOK}/assets/{kid}.svg', 'w', encoding='utf-8', newline='\n').write(s)
 
 
@@ -314,7 +314,7 @@ def projeler(dar):
         for i, (u, L) in enumerate(satir):
             c = ton(renk, (i - 1.5) * .018, 1.06); o.append(f'<path d="M{n1(x+PX)} {n1(y)}H{n1(x+g-PX)}" stroke="#fff" stroke-opacity=".07"/>'); y += 10
             o.append(halka(x + PX + 17, y + 21, 17, c, simgele({'d': S[u[3]], 'dolu': 0}, x + PX + 17, y + 21, 18)) + ciz('ad', u[0], x + TX, y + b1 - 1, b1, '#fff')); y += b1 + 4
-            for l in L: y += sb; o.append(dizgi(l, x + TX, y - sb * .22, b2, '#b3bac4'))
+            for l in L: y += sb; o.append(dizgi(l, x + TX, y - sb * .22, b2, '#c9b3b5'))
             y += 10
     et = '. '.join(f'{u[0]}: {u[2]}' for k in KUME for u in k[7]).replace('&', '&amp;'); harf = ''.join(f'<path id="h{i}" d="{d}"/>' for i, d in HARF.values())
     open(f'{KOK}/assets/projeler{"-dar" if dar else ""}.svg', 'w', encoding='utf-8', newline='\n').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{et}"><defs>{ZEMIN}{harf}</defs>{"".join(o)}</svg>'); return W, H
@@ -331,7 +331,7 @@ def benioku():
 
 
 if __name__ == '__main__':
-    kisiler(); print('projeler', projeler(0), projeler(1))
+    kisiler(); print('projeler', projeler(0), projeler(1)); benioku()
     D, BOY = dugumler(); denetle(D, BOY); B = baglar(D, BOY)
     json.dump({'boy': BOY, 'rs': RS, 'h': H, 'dugum': D, 'bag': B, 'kume': [k[0] for k in KUME]}, open(f'{KOK}/src/graf.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))
     for y, ek in (('genis', ''), ('dar', '-dar')):

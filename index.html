@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Memati 8383</title>
 <meta name="description" content="Yaptıklarım ve kullandığım teknolojiler, gezilebilen bir grafikte.">
-<meta name="theme-color" content="#141519">
+<meta name="theme-color" content="#140d0e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230c0e12' stroke='%23dfe5ec' stroke-width='1.5'/%3E%3Cpath d='M10 11l6 11 6-11' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:dark;--yazi:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:#141519;overflow:hidden;overscroll-behavior:none}
+html,body{margin:0;height:100%;background:#140d0e;overflow:hidden;overscroll-behavior:none}
 body{font:400 15px/1.5 var(--yazi);color:#c3c9d1}
 #sahne{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 #sahne.tut{cursor:grabbing}#sahne.uzer{cursor:pointer}
-#panel{position:fixed;right:max(28px,env(safe-area-inset-right));top:50%;width:324px;max-height:calc(100dvh - 56px);overflow:auto;padding:22px 24px 24px;border-radius:16px;background:rgba(24,26,31,.92);border:1px solid color-mix(in srgb,var(--r1,#fff) 26%,transparent);opacity:0;visibility:hidden;transform:translate(14px,-50%);transition:opacity .35s,transform .5s cubic-bezier(.2,.9,.3,1),visibility 0s .5s}
+#panel{position:fixed;right:max(28px,env(safe-area-inset-right));top:50%;width:324px;max-height:calc(100dvh - 56px);overflow:auto;padding:22px 24px 24px;border-radius:16px;background:rgba(28,18,20,.92);border:1px solid color-mix(in srgb,var(--r1,#fff) 26%,transparent);opacity:0;visibility:hidden;transform:translate(14px,-50%);transition:opacity .35s,transform .5s cubic-bezier(.2,.9,.3,1),visibility 0s .5s}
 #panel.acik{opacity:1;visibility:visible;transform:translate(0,-50%);transition:opacity .35s,transform .5s cubic-bezier(.2,.9,.3,1)}
 #panel h1{margin:0 34px 6px 0;font-size:21px;line-height:1.25;font-weight:600;color:#fff;text-wrap:balance}
 #panel p{margin:0;text-wrap:pretty}
@@ -34,7 +34,7 @@ body{font:400 15px/1.5 var(--yazi);color:#c3c9d1}
 #yedek{display:none;position:fixed;inset:0;width:100%;height:100%;object-fit:contain}
 @media (max-width:760px),(max-aspect-ratio:4/5){
 #panel{right:12px;left:12px;top:auto;bottom:max(12px,env(safe-area-inset-bottom));width:auto;max-height:46dvh;transform:translate(0,16px)}
-#panel.acik{transform:none}#ipucu{display:none}#panel{background:rgba(24,26,31,.97)}}
+#panel.acik{transform:none}#ipucu{display:none}#panel{background:rgba(28,18,20,.97)}}
 @media (prefers-reduced-motion:reduce){#panel,#panel.acik,#ipucu{transition:none}}
 </style>
 </head>
