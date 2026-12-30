@@ -24,10 +24,6 @@ Low-level'dan yüksek seviyeye — sistemin dibinden arayüze, uçtan uca.
 </picture>
 </p>
 
-<a href="https://memati8383.github.io/Memati8383/">
-<img src="assets/simdi.svg" width="100%" alt="Şu an: odak nmapi, öğreniyorum ESP32 int8, sırada nirengi">
-</a>
-
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
@@ -155,28 +151,6 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 </table>
 
 <div align="center">
-
-### Mimari
-
-</div>
-
-<a href="https://github.com/Memati8383/nmapi">
-<img src="assets/mimari-nmapi.svg" width="100%" alt="nmapi mimarisi: hedef, tarama, servis tespiti, rapor">
-</a>
-
-<a href="https://github.com/Memati8383/argus">
-<img src="assets/mimari-argus.svg" width="100%" alt="argus mimarisi: sorgu, 107 site, süzgeç, konsol">
-</a>
-
-<div align="center">
-
-### Zaman Çizelgesi
-
-</div>
-
-<img src="assets/zaman-cizelgesi.svg" width="100%" alt="Aralık 2026 projeleri: HackKeys, argus, nirengi, kadraj, mcu assistant, nmapi">
-
-<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
 </div>
 
@@ -189,31 +163,6 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Memati8383/Memati8383/output/github-contribution-grid-snake.svg" />
   <img src="https://raw.githubusercontent.com/Memati8383/Memati8383/output/github-contribution-grid-snake.svg" alt="Etkinlik akışı" width="100%" />
 </picture>
-
-<br /><br />
-
-<img src="profile-3d-contrib/profile-3d.svg" width="100%" alt="3D katkı grafiği" />
-
-<div align="center">
-
-### İstatistik
-
-<img src="https://streak-stats.demolab.com?user=Memati8383&background=1a1113&border=3a1a1d&stroke=ff2d2d&ring=ff2d2d&fire=ff6b35&currStreakNum=ff2d2d&sideNums=d7b8ba&currStreakLabel=ff2d2d&sideLabels=d7b8ba&dates=8a6a6c" alt="Katkı serisi" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Memati8383&theme=github_dark" alt="Profil özeti" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Memati8383&theme=github_dark" alt="Dile göre commit" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Memati8383&theme=github_dark" alt="Dile göre repo" />
-
-</div>
-
-<div align="center">
-
-### Yıldız Geçmişi
-
-<img src="https://api.star-history.com/svg?repos=Memati8383/nmapi,Memati8383/argus,Memati8383/kadraj,Memati8383/nirengi,Memati8383/HackKeys,Memati8383/turkish-mcu-assistant&type=Date&theme=dark" width="100%" alt="Yıldız geçmişi" />
-
-</div>
 
 <br /><br />
 
