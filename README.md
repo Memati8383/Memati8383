@@ -178,16 +178,15 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 <a href="https://github.com/Memati8383">
   <img src="https://img.shields.io/github/followers/Memati8383?style=flat-square&label=Takip%C3%A7i&logo=github&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Takipçi" />
 </a>
+<a href="https://github.com/Memati8383">
+  <img src="https://komarev.com/ghpvc/?username=Memati8383&label=Ziyaret&color=ff2d2d&style=flat-square&labelColor=0d0d0d" alt="Ziyaretçi sayısı" />
+</a>
 
 </div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
   <br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=Memati8383&label=Ziyaret&color=ff2d2d&style=flat-square" alt="Ziyaretçi sayısı" />
-
-<br /><br />
 
 > _Her satır kod, bir imza değerinde_
 
