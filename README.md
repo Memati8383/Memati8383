@@ -49,22 +49,9 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 ### Yığın
 
-**Diller**
-
 <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=ff0000" alt="Python" /> <img src="https://img.shields.io/badge/C%2B%2B-0d0d0d?style=flat-square&logo=cplusplus&logoColor=ff0000" alt="C++" /> <img src="https://img.shields.io/badge/C%23-0d0d0d?style=flat-square&logo=dotnet&logoColor=ff0000" alt="C#" /> <img src="https://img.shields.io/badge/Kotlin-0d0d0d?style=flat-square&logo=kotlin&logoColor=ff0000" alt="Kotlin" /> <img src="https://img.shields.io/badge/Rust-0d0d0d?style=flat-square&logo=rust&logoColor=ff0000" alt="Rust" /> <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=ff0000" alt="TypeScript" />
-
-**Masaüstü & Sistem**
-
-<img src="https://img.shields.io/badge/Win32-0d0d0d?style=flat-square" alt="Win32" /> <img src="https://img.shields.io/badge/DirectX%2011-0d0d0d?style=flat-square" alt="DirectX 11" /> <img src="https://img.shields.io/badge/Dear%20ImGui-0d0d0d?style=flat-square" alt="Dear ImGui" /><br />
-<img src="https://img.shields.io/badge/.NET%208-0d0d0d?style=flat-square&logo=dotnet&logoColor=ff0000" alt=".NET 8" /> <img src="https://img.shields.io/badge/Tauri%202-0d0d0d?style=flat-square&logo=tauri&logoColor=ff0000" alt="Tauri 2" /> <img src="https://img.shields.io/badge/Slint-0d0d0d?style=flat-square&logo=slint&logoColor=ff0000" alt="Slint" />
-
-**Mobil & Web**
-
-<img src="https://img.shields.io/badge/Android-0d0d0d?style=flat-square&logo=android&logoColor=ff0000" alt="Android" /> <img src="https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=ff0000" alt="React" /> <img src="https://img.shields.io/badge/Supabase-0d0d0d?style=flat-square&logo=supabase&logoColor=ff0000" alt="Supabase" /> <img src="https://img.shields.io/badge/SQLite-0d0d0d?style=flat-square&logo=sqlite&logoColor=ff0000" alt="SQLite" />
-
-**Altyapı**
-
-<img src="https://img.shields.io/badge/Linux-0d0d0d?style=flat-square&logo=linux&logoColor=ff0000" alt="Linux" /> <img src="https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=ff0000" alt="Docker" /> <img src="https://img.shields.io/badge/Git-0d0d0d?style=flat-square&logo=git&logoColor=ff0000" alt="Git" /> <img src="https://img.shields.io/badge/Bash-0d0d0d?style=flat-square&logo=gnubash&logoColor=ff0000" alt="Bash" />
+<img src="https://img.shields.io/badge/Win32-0d0d0d?style=flat-square" alt="Win32" /> <img src="https://img.shields.io/badge/DirectX%2011-0d0d0d?style=flat-square" alt="DirectX 11" /> <img src="https://img.shields.io/badge/Dear%20ImGui-0d0d0d?style=flat-square" alt="Dear ImGui" /> <img src="https://img.shields.io/badge/.NET%208-0d0d0d?style=flat-square&logo=dotnet&logoColor=ff0000" alt=".NET 8" /> <img src="https://img.shields.io/badge/Tauri%202-0d0d0d?style=flat-square&logo=tauri&logoColor=ff0000" alt="Tauri 2" /> <img src="https://img.shields.io/badge/Slint-0d0d0d?style=flat-square&logo=slint&logoColor=ff0000" alt="Slint" />
+<img src="https://img.shields.io/badge/Android-0d0d0d?style=flat-square&logo=android&logoColor=ff0000" alt="Android" /> <img src="https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=ff0000" alt="React" /> <img src="https://img.shields.io/badge/Supabase-0d0d0d?style=flat-square&logo=supabase&logoColor=ff0000" alt="Supabase" /> <img src="https://img.shields.io/badge/SQLite-0d0d0d?style=flat-square&logo=sqlite&logoColor=ff0000" alt="SQLite" /> <img src="https://img.shields.io/badge/Linux-0d0d0d?style=flat-square&logo=linux&logoColor=ff0000" alt="Linux" /> <img src="https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=ff0000" alt="Docker" /> <img src="https://img.shields.io/badge/Git-0d0d0d?style=flat-square&logo=git&logoColor=ff0000" alt="Git" /> <img src="https://img.shields.io/badge/Bash-0d0d0d?style=flat-square&logo=gnubash&logoColor=ff0000" alt="Bash" />
 
 <br />
 
