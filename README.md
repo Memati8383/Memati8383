@@ -180,12 +180,6 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 <a href="https://github.com/Memati8383">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMemati8383&query=%24.created_at&label=Hesap&style=flat-square&logo=github&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Hesap tarihi" />
 </a>
-<a href="https://github.com/Memati8383/Memati8383/actions/workflows/snake.yaml">
-  <img src="https://img.shields.io/github/actions/workflow/status/Memati8383/Memati8383/snake.yaml?style=flat-square&label=Snake&logo=githubactions&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Actions durumu" />
-</a>
-<a href="https://wakatime.com">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2FMemati8383%2Fstats%2Flast_7_days&query=%24.data.human_readable_total&label=Wakatime%20%2F%20hafta&style=flat-square&logo=wakatime&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Wakatime kodlama süresi" />
-</a>
 
 </div>
 
