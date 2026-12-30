@@ -1,3 +1,12 @@
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/graf-dar-sabit.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/graf-sabit.svg">
+  <source media="(max-width: 640px)" srcset="assets/graf-dar.svg">
+  <img src="assets/graf.svg" width="100%" alt="Memati 8383: projeler ve kullandığım araçlar">
+</picture>
+</p>
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Memati8383/Memati8383/main/images/avatar-dark-v2.svg#gh-dark-mode-only" width="180" height="180" alt="Memati 8383" />
@@ -134,6 +143,19 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+### Projelerde neler var
+
+</div>
+
+<a href="https://github.com/Memati8383">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/projeler-dar.svg">
+  <img src="assets/projeler.svg" width="100%" alt="nmapi, argus, kadraj, turkish-mcu-assistant, HackKeys, nirengi ve Yığın — her projenin ne yaptığı">
+</picture>
+</a>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
