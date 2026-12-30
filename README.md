@@ -47,7 +47,7 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 </td>
 <td width="42%" valign="top">
 
-### Yığın
+### Araçlar
 
 <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=ff0000" alt="Python" /> <img src="https://img.shields.io/badge/C%2B%2B-0d0d0d?style=flat-square&logo=cplusplus&logoColor=ff0000" alt="C++" /> <img src="https://img.shields.io/badge/C%23-0d0d0d?style=flat-square&logo=dotnet&logoColor=ff0000" alt="C#" /> <img src="https://img.shields.io/badge/Kotlin-0d0d0d?style=flat-square&logo=kotlin&logoColor=ff0000" alt="Kotlin" /> <img src="https://img.shields.io/badge/Rust-0d0d0d?style=flat-square&logo=rust&logoColor=ff0000" alt="Rust" /> <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=ff0000" alt="TypeScript" />
 <img src="https://img.shields.io/badge/Win32-0d0d0d?style=flat-square" alt="Win32" /> <img src="https://img.shields.io/badge/DirectX%2011-0d0d0d?style=flat-square" alt="DirectX 11" /> <img src="https://img.shields.io/badge/Dear%20ImGui-0d0d0d?style=flat-square" alt="Dear ImGui" /> <img src="https://img.shields.io/badge/.NET%208-0d0d0d?style=flat-square&logo=dotnet&logoColor=ff0000" alt=".NET 8" /> <img src="https://img.shields.io/badge/Tauri%202-0d0d0d?style=flat-square&logo=tauri&logoColor=ff0000" alt="Tauri 2" /> <img src="https://img.shields.io/badge/Slint-0d0d0d?style=flat-square&logo=slint&logoColor=ff0000" alt="Slint" />
