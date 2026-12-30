@@ -15,6 +15,14 @@ Low-level'dan yüksek seviyeye — sistemin dibinden arayüze, uçtan uca.
 
 </div>
 
+<div align="center">
+
+<a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=ff0000" alt="GitHub" /></a>
+<a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=flat-square&logo=instagram&logoColor=ff0000" alt="Instagram" /></a>
+<a href="https://memati8383.github.io/terminal-portfolio/"><img src="https://img.shields.io/badge/Portfolyo-0d0d0d?style=flat-square&logo=gnometerminal&logoColor=ff0000" alt="Terminal Portfolyo" /></a>
+
+</div>
+
 <p>
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/graf-dar-sabit.svg">
@@ -199,15 +207,8 @@ TypeScript ███████░░░░░░░░░░░░░░░░
 </div>
 
 <div align="center">
-
-### Bana ulaş
-
-<a href="https://github.com/Memati8383"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=ff0000" alt="GitHub" /></a>
-<a href="https://instagram.com/ferit22901"><img src="https://img.shields.io/badge/Instagram-0d0d0d?style=flat-square&logo=instagram&logoColor=ff0000" alt="Instagram" /></a>
-<a href="https://memati8383.github.io/terminal-portfolio/"><img src="https://img.shields.io/badge/Portfolyo-0d0d0d?style=flat-square&logo=gnometerminal&logoColor=ff0000" alt="Terminal Portfolyo" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
-<br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=ff0000&height=2" width="100%" alt="" />
+  <br /><br />
 
 > _Her satır kod, bir imza değerinde_
 
