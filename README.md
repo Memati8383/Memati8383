@@ -25,11 +25,6 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 İşin ölçüsü basit: okunur kod, çalışan çıktı, gereksiz hiçbir şey.
 
-- **Tengri** — 80 ince ayar, 92 registry anahtarı, MFT analizi
-- **argus** — 107 sitede OSINT & recon
-- **HackKeys** — tamamen çevrimdışı Android klavyesi
-- **nirengi** — Türkiye açık veri haritası
-
 </td>
 <td width="42%" valign="top">
 
@@ -71,13 +66,13 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 <tr>
 <td width="33%" align="center" valign="top">
 <br />
-<b>Tengri</b> ★1
+<b>nmapi</b>
 <br />
-<sub>Sistem optimizasyon motoru — 80 ince ayar, 92 registry anahtarı, MFT analizi</sub>
+<sub>Ağ ve port tarayıcı — TCP/UDP/SYN taraması, servis tespiti, Nmap benzeri raporlar</sub>
 <br /><br />
-<sub>C++ · Windows</sub>
+<sub>Rust · Windows</sub>
 <br /><br />
-<a href="https://github.com/Memati8383/Tengri"><img src="https://img.shields.io/badge/repoya_git-990000?style=flat-square&logo=github&logoColor=white" alt="Tengri reposu" /></a>
+<a href="https://github.com/Memati8383/nmapi"><img src="https://img.shields.io/badge/repoya_git-990000?style=flat-square&logo=github&logoColor=white" alt="nmapi reposu" /></a>
 <br /><br />
 </td>
 <td width="33%" align="center" valign="top">
