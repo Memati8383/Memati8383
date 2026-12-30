@@ -143,21 +143,25 @@ Düşük seviyeden (registry, MFT, süreç belleği) yüksek seviyeye (arayüz, 
 
 ### Etkinlik
 
-<img src="https://raw.githubusercontent.com/Memati8383/Memati8383/output/github-contribution-grid-snake-dark.svg" alt="Etkinlik akışı" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Memati8383/Memati8383/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Memati8383/Memati8383/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Memati8383/Memati8383/output/github-contribution-grid-snake.svg" alt="Etkinlik akışı" width="100%" />
+</picture>
 
 <br /><br />
 
 <a href="https://github.com/Memati8383">
-  <img src="https://img.shields.io/badge/Y%C4%B1ld%C4%B1z-3-1a0000?style=flat-square&logo=github&logoColor=ff0000&labelColor=0d0d0d" alt="Yıldız" />
+  <img src="https://img.shields.io/github/stars/Memati8383/Memati8383?style=flat-square&label=Y%C4%B1ld%C4%B1z&logo=github&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Yıldız" />
 </a>
 <a href="https://github.com/Memati8383">
-  <img src="https://img.shields.io/badge/Commit-1.2k-1a0000?style=flat-square&logo=git&logoColor=ff0000&labelColor=0d0d0d" alt="Commit" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3AMemati8383&query=%24.total_count&label=Commit&style=flat-square&logo=git&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Commit" />
 </a>
 <a href="https://github.com/Memati8383">
-  <img src="https://img.shields.io/badge/Repo-34-1a0000?style=flat-square&logo=gitbook&logoColor=ff0000&labelColor=0d0d0d" alt="Repo" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMemati8383&query=%24.public_repos&label=Repo&style=flat-square&logo=gitbook&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Repo" />
 </a>
 <a href="https://github.com/Memati8383">
-  <img src="https://img.shields.io/badge/Katk%C4%B1-33%20repo-1a0000?style=flat-square&logo=githubactions&logoColor=ff0000&labelColor=0d0d0d" alt="Katkı" />
+  <img src="https://img.shields.io/github/followers/Memati8383?style=flat-square&label=Takip%C3%A7i&logo=github&logoColor=ff0000&labelColor=0d0d0d&color=1a0000" alt="Takipçi" />
 </a>
 
 </div>
